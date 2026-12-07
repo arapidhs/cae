@@ -37,7 +37,7 @@ We shall use the term noisy neighbor
 for any quantity that can play the role of a random variable in the definition
 of a rule.
 
-### Compositions
+### Composition
 A general and quite powerful method of extending the range of behavior
 that can be explored with a cellular automata machine is by rule composition.
 62 Chapter 7. Neighbors and neighborhoods
